@@ -139,6 +139,6 @@ Ce projet est sous licence MIT.
 
 ## 👩‍💻 Auteur
 
-Développé par [Ben lazreg haifa]
+Développé par [Chaima Monastiri](https://github.com/ChaimaMounastiri)
 
 ---
